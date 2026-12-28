@@ -2,7 +2,7 @@
 
 Name: Prince Adonu  
 Student ID: 22481545  
-Repository: https://github.com/cixmant123/dcit201-assignments1-java-22481545
+Repository: https://github.com/cixmant123/dcit201-assignment1-java-22481545
 
 ## Question 1: Encapsulation
 
